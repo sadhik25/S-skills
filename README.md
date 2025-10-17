@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently working on **Sentimental Analysis Through Text**
 
-- 🌱 I’m currently learning **Flask,ReactJs,Bootstrap**
+- 🌱 I’m currently learning **Flask,Bootstrap**
 
 - 👯 I’m looking to collaborate on **Beginner-friendly projects in "Python" or "Java"- Frontend projects using "React.js"**
 
